@@ -1,0 +1,10 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "test -f maintenance/index.html"
+  publish = "maintenance"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
